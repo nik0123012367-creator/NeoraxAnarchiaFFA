@@ -1,0 +1,27 @@
+name: NeoraxAnarchiaFFA
+version: 1.0-SNAPSHOT
+main: me.neoraxmc.anarchiaffa.NeoraxAnarchiaFFA
+api-version: '1.21'
+author: neoraxMC.aternos.me
+description: Kompletny plugin Anarchia FFA (15 systemow w 1)
+commands:
+  rtp:
+    description: Losowa teleportacja na arene FFA
+    aliases: [losowetp, randomtp]
+  kit:
+    description: Zestaw startowy PvP FFA
+    aliases: [zestaw, eq]
+  spawn:
+    description: Teleportacja na spawn
+  setspawn:
+    description: Ustawia punkt spawnu
+    permission: neorax.ffa.admin
+  schowek:
+    description: Otwiera schowek na koxy i refy
+    aliases: [depozyt, limity]
+  report:
+    description: Zglasza gracza administracji
+    aliases: [zglos]
+  killstreak:
+    description: Pokazuje serie zabojstw
+    aliases: [ks, seria]
